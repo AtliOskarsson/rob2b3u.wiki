@@ -22,3 +22,6 @@ Ennþá að kára hann.
 
 19/09/2019<br>
 Búinn að setja hann samann.
+
+24/0*/2019
+Prufuðum að keira hann ogtókum hann svo í sundur.

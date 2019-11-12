@@ -24,4 +24,7 @@ Ennþá að kára hann.
 Búinn að setja hann samann.
 
 24/0*/2019
-Prufuðum að keira hann ogtókum hann svo í sundur.
+Prufuðum að keira hann og tókum hann svo í sundur.
+
+12/11/2019 <br>
+Tókst að koma "Fætum" Jóns upp.

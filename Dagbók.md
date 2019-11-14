@@ -23,8 +23,44 @@ Ennþá að kára hann.
 19/09/2019<br>
 Búinn að setja hann samann.
 
-24/0*/2019
+24/09/2019<br>
 Prufuðum að keira hann og tókum hann svo í sundur.
 
+26/09/2019<br>
+Vorum að vinna í því að beturumbæta hann.
+
+01/10/2019<br>
+Prufuðum að keyra hann en hann vildi ekki lifta fótum sínum upp
+
+03/10/2019<br>
+Tókum hann í sundur aftur og byrjuðum að láta motora til að stjórna fótum hanns til að lyfta þeim.
+
+08/10/2019<br>
+Erum ennþá að láta mótorana á hann
+
+10/10/2019<br>
+Búnir að láta mótora á hann Jón
+
+01/10/2019<br>
+Hann jón vill ekki fara upp stigann þannig að við þurfum að pæla hvað við eigum að gera við hann
+
+15/10/2019<br>
+Tókum hann Jón í sundur og settum hann samann
+
+17/10/2019<br>
+Vorum að hugleiða um hvað við ættum að gera
+
+22/10/2019<br>
+Vorum að testa hann en ekkert var að virka
+
+24/10/2019<br>
+Vorum enn að testa hann og prufuðum að taka hann aftur í sundur og 
+
+29/10/2019<br>
+
+
+31/10/2019<br>
+
+
 12/11/2019 <br>
-Tókst að koma "Fætum" Jóns upp.
+Tókst að koma "Fætum" Jóns upp, með því að láta smá þyngd bakhliðina.

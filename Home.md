@@ -1,1 +1,1 @@
-Velkomin í robotics Wiki hjá Atla.
+Velkomin í robotics Wiki hjá Atla og Axel.

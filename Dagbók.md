@@ -72,4 +72,4 @@ Atli kom ekki Í tíma.
 Það var Unnið ekki á neinu.
 
 21/11/2019 <br>
-fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað.
+fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað. - Atli

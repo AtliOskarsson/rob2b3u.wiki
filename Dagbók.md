@@ -21,16 +21,16 @@ Hann er ennþá í vinnslu.
 Ennþá að kára hann.
 
 19/09/2019<br>
-Búinn að setja hann samann.
+Búinn að setja hann saman.
 
 24/09/2019<br>
-Prufuðum að keira hann og tókum hann svo í sundur.
+Prufuðum að keyra hann og tókum hann svo í sundur.
 
 26/09/2019<br>
 Vorum að vinna í því að beturumbæta hann.
 
 01/10/2019<br>
-Prufuðum að keyra hann en hann vildi ekki lifta fótum sínum upp
+Prufuðum að keyra hann en hann vildi ekki lyfta fótum sínum upp
 
 03/10/2019<br>
 Tókum hann í sundur aftur og byrjuðum að láta motora til að stjórna fótum hanns til að lyfta þeim.
@@ -51,13 +51,13 @@ Tókum hann Jón í sundur og settum hann samann
 Vorum að hugleiða um hvað við ættum að breyta því að Jón var ekki með nógu mikið grip.
 
 22/10/2019<br>
-Vorum að testa hann en ekkert var að virka
+Vorum að testa Jón en hann gat ekki lyft "fótunum" sínum.
 
 24/10/2019<br>
-Vorum enn að testa hann og prufuðum að taka hann aftur í sundur og 
+Vorum enn að testa hann. 
 
 12/11/2019 <br>
-Tókst að koma "Fætum" Jóns upp, með því að láta smá þyngd bakhliðina.
+Tókst að koma "fótum" Jóns upp, með því að láta smá þyngd bakhliðina.
 
 21/11/2019 <br>
-fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað. - Atli
+fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað. -Atli það ekki

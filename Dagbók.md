@@ -48,7 +48,7 @@ Hann jón vill ekki fara upp stigann þannig að við þurfum að pæla hvað vi
 Tókum hann Jón í sundur og settum hann samann
 
 17/10/2019<br>
-Vorum að hugleiða um hvað við ættum að gera
+Vorum að hugleiða um hvað við ættum að breyta því að Jón var ekki með nógu mikið grip.
 
 22/10/2019<br>
 Vorum að testa hann en ekkert var að virka

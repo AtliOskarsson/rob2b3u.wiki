@@ -56,20 +56,11 @@ Vorum að testa hann en ekkert var að virka
 24/10/2019<br>
 Vorum enn að testa hann og prufuðum að taka hann aftur í sundur og 
 
-29/10/2019<br>
-
-
-31/10/2019<br>
-
-
 12/11/2019 <br>
 Tókst að koma "Fætum" Jóns upp, með því að láta smá þyngd bakhliðina.
 
 14/11/2019 <br>
 Atli kom ekki Í tíma.
-
-19/11/2019 <br>
-Það var Unnið ekki á neinu.
 
 21/11/2019 <br>
 fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað. - Atli

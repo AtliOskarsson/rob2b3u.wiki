@@ -6,7 +6,7 @@ vann á hugmyndum, líst best á stiga robot. Forkaði repository. downloadaði 
 Skrifaði lýsingu, Vantar aðeins upp á að klára hana.
 
 03/09/2019 <br>
-Kláruðum að skrifa lýsingu og byrjuðum að finna hugmyndir um hvernig á að byggja Jón.
+Axel kom í hópinn. Kláruðum að skrifa lýsingu og byrjuðum að finna hugmyndir um hvernig á að byggja Jón.
 
 05/09/2019 <br>
 Byrjuðum að smíða robotinn.

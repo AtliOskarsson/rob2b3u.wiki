@@ -60,4 +60,7 @@ Vorum enn að testa hann.
 Tókst að koma "fótum" Jóns upp, með því að láta smá þyngd bakhliðina.
 
 21/11/2019 <br>
-fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað. -Atli það ekki
+fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að láta Jón stoppa á réttum stað.
+
+26/11/2019 <br>
+Unnum á skýrsluni.

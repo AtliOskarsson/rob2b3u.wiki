@@ -64,3 +64,6 @@ fór yfir skýrsluna, setti kóða inn og las aðeins um nokkrar lausnir til að
 
 26/11/2019 <br>
 Unnum á skýrsluni.
+
+03/12/2019 <br>
+Unnum á skýrslunni.
